@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bienvenido a mi app con Node.js</title>
+  <!-- Enlace a la hoja de estilos de Font Awesome desde su CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    /* Estilos generales */
+    body {
+      font-family: Arial, sans-serif;
+      padding: 2em;
+      background-color: #ffe9f2;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    h1 {
+      color: #d6336c;
+      margin-bottom: 1em;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      margin: 10px 0;
+    }
+
+    /* Estilos para enlaces como botones */
+    .button {
+      display: inline-block;
+      padding: 12px 24px;
+      margin: 8px;
+      background: linear-gradient(135deg, #f78fb3, #f368e0);
+      color: #fff;
+      font-size: 18px;
+      text-decoration: none;
+      border: none;
+      border-radius: 30px;
+      box-shadow: 0 4px 6px rgba(198, 52, 93, 0.3);
+      transition: background 0.3s ease, box-shadow 0.2s ease, transform 0.1s ease;
+      font-weight: bold;
+    }
+
+    .button:hover {
+      background: linear-gradient(135deg, #f368e0, #f78fb3);
+      box-shadow: 0 6px 10px rgba(198, 52, 93, 0.4);
+      transform: translateY(-2px);
+    }
+
+    .button:active {
+      box-shadow: 0 3px 5px rgba(198, 52, 93, 0.5);
+      transform: translateY(0);
+    }
+
+    .button:focus {
+      outline: none;
+      box-shadow: 0 0 0 4px rgba(198, 52, 93, 0.5);
+    }
+  </style>
+</head>
+<body>
+  <h1>Bienvenido a mi app con Node.js</h1>
+  <p>Explora las rutas disponibles:</p>
+  <ul>
+    <li><a href="/hola" class="button"><i class="fas fa-hand-spock"></i> /hola</a></li>
+    <li><a href="/adios" class="button"><i class="fas fa-hand-paper"></i> /adios</a></li>
+    <li><a href="/pregunta" class="button"><i class="fas fa-question-circle"></i> /pregunta</a></li>
+    <li><a href="/respuesta" class="button"><i class="fas fa-calendar-check"></i> /respuesta</a></li>
+    <li><a href="/pedido" class="button"><i class="fas fa-cake-candles"></i> /pedido</a></li>
+  </ul>
+</body>
+</html>
+
+
